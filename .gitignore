@@ -1,0 +1,31 @@
+# Terraform
+
+*.tfstate
+*.tfstate.*
+.terraform/
+.terragrunt-cache/
+
+crash.log
+
+override.tf
+override.tf.json
+
+*_override.tf
+*_override.tf.json
+
+terraform.rc
+terraform.tfvars
+*.tfvars
+
+# IDE
+
+.idea/
+.vscode/
+
+# macOS
+
+.DS_Store
+
+# Logs
+
+*.log
