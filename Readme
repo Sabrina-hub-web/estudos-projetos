@@ -1,0 +1,80 @@
+# estudos-projetos
+
+## Descrição
+
+Este projeto contém a infraestrutura como código (IaC) utilizando **Terraform** e **Terragrunt** para provisionamento de recursos em ambiente AWS.
+
+## Tecnologias
+
+- Terraform
+- Terragrunt
+- AWS
+- GitHub
+
+## Estrutura do Projeto
+
+```
+.
+├── modules/
+├── environments/
+│   ├── dev/
+│   ├── hml/
+│   └── prod/
+├── terragrunt.hcl
+└── README.md
+```
+
+## Pré-requisitos
+
+- Terraform >= 1.5
+- Terragrunt >= 0.60
+- AWS CLI configurado
+- Credenciais AWS válidas
+
+## Instalação
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/empresa/repositorio.git
+cd repositorio
+```
+
+## Inicialização
+
+```bash
+terragrunt init
+```
+
+## Planejamento
+
+```bash
+terragrunt plan
+```
+
+## Aplicação
+
+```bash
+terragrunt apply
+```
+
+## Destruição
+
+```bash
+terragrunt destroy
+```
+
+## Estrutura dos Ambientes
+
+Cada ambiente possui sua própria configuração:
+
+- dev
+- hml
+- prod
+
+## Boas Práticas
+
+- Não versionar arquivos `.tfstate`
+- Utilizar Remote State
+- Executar `terragrunt plan` antes do `apply`
+- Utilizar Pull Requests para alterações
